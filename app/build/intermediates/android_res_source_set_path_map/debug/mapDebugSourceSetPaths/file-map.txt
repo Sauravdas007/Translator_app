@@ -1,0 +1,7 @@
+com.example.offlinetranslator.app-pngs-0 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\build\generated\res\pngs\debug
+com.example.offlinetranslator.app-updated_navigation_xml-1 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\build\generated\updated_navigation_xml\debug
+com.example.offlinetranslator.app-packageDebugResources-2 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.offlinetranslator.app-packageDebugResources-3 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.offlinetranslator.app-debug-4 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.offlinetranslator.app-debug-5 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\src\debug\res
+com.example.offlinetranslator.app-main-6 C:\Users\asus\AndroidStudioProjects\OfflineTranslator\app\src\main\res
